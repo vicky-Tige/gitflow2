@@ -1,0 +1,8 @@
+git branch -a/// list all braches
+git checkout -b feature/newbranch // create a newbranch
+git checkout branchname // switching to an existing branc
+
+
+create a develop branch
+
+git push --set -upstream origin develop
